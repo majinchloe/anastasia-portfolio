@@ -1,6 +1,6 @@
 .bio { --space:clamp(50px,5.5vw,84px) }
 .bio p,.bio dd { font-size:clamp(15px,1.15vw,17px); line-height:1.72; color:#47405f }
-.bio img { display:block; width:100%; height:auto; filter:brightness(1.055); mix-blend-mode:multiply }
+.bio img { display:block; width:100%; height:auto }
 .bio :is(h1,h2) { font:400 clamp(32px,3.2vw,48px)/1.12 var(--serif); letter-spacing:-.035em; margin:0 0 26px }
 .bio h1 { font-size:clamp(44px,5.2vw,79px); margin:18px 0 24px }
 .bio em { font-style:normal; color:var(--purple) }
