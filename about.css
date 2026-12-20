@@ -1,0 +1,47 @@
+.bio { --space:clamp(50px,5.5vw,84px) }
+.bio p,.bio dd { font-size:clamp(15px,1.15vw,17px); line-height:1.72; color:#47405f }
+.bio img { display:block; width:100%; height:auto; filter:brightness(1.055); mix-blend-mode:multiply }
+.bio :is(h1,h2) { font:400 clamp(32px,3.2vw,48px)/1.12 var(--serif); letter-spacing:-.035em; margin:0 0 26px }
+.bio h1 { font-size:clamp(44px,5.2vw,79px); margin:18px 0 24px }
+.bio em { font-style:normal; color:var(--purple) }
+.bio .eyebrow { color:#a44734 }
+.intro,.toolkit,.beyond .wrap { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:6%; padding-block:var(--space) }
+.intro { padding-block:clamp(40px,4vw,70px) }
+.bio .lead { font:500 clamp(19px,1.55vw,24px)/1.48 var(--display); color:#654b81 }
+.actions { display:flex; gap:12px; margin-top:30px; flex-wrap:wrap }
+.strengths { background:linear-gradient(115deg,#ede2ef,#faf0ed); padding-block:var(--space) }
+.strengths h2 { margin-bottom:40px }
+.three { display:grid; grid-template-columns:repeat(3,1fr); gap:4% }
+.three>div+div { border-left:1px solid #cdbbd1; padding-left:10% }
+.three svg { fill:none; stroke:#c55844; stroke-width:1.4; stroke-linejoin:round; stroke-linecap:round }
+.three h3,.toolkit li { font:600 clamp(19px,1.6vw,24px)/1.24 var(--display) }
+.three h3 { margin:16px 0 10px }
+.three p { margin:0 }
+.toolkit { align-items:start; border-bottom:1px solid #ebdce0 }
+.toolkit ul,.toolkit dl { margin:0; list-style:none; padding:0 }
+.toolkit li,.toolkit dl div { display:flex; align-items:center; min-height:62px; gap:14px; padding:12px 0 }
+.toolkit li+li,.toolkit dl div+div { border-top:1px solid #ebdce0 }
+.toolkit li::before { content:''; width:9px; height:9px; border-radius:50%; background:var(--coral) }
+.toolkit li:nth-child(even)::before { background:#9872ac }
+.toolkit dt { flex:0 0 31%; font-weight:700; color:#67487b }
+.toolkit dd { margin:0; font-size:15px }
+.beyond { background:linear-gradient(var(--offwhite) 70%,#ffe7e2) }
+.beyond .wrap { grid-template-columns:40% 1fr; gap:9% }
+.beyond .button { margin-top:8px }
+@media(max-width:950px) {
+  .intro { grid-template-columns:55% 1fr; gap:3% }
+  .actions .button { padding-inline:15px; gap:9px }
+  .toolkit dl div { display:block }
+}
+@media(max-width:760px) {
+  .intro,.toolkit,.three,.beyond .wrap { grid-template-columns:1fr; gap:32px }
+  .intro img { max-width:410px; margin:auto }
+  .three>div+div { border:0; padding:0 }
+  .three svg { float:left; margin-right:15px; width:26px; height:26px }
+  .three h3 { margin-top:0 }
+  .toolkit dl div { display:flex }
+  .beyond img { max-width:300px; margin:auto }
+  .toolkit dt { font-size:14px }
+  .toolkit dd { font-size:14px }
+  .bio h1 { font-size:clamp(36px,10vw,55px) }
+}

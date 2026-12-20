@@ -2,7 +2,7 @@ const menuButton=document.querySelector('.menu-toggle');const nav=document.query
 document.getElementById('year').textContent=new Date().getFullYear();
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!reducedMotion&&'IntersectionObserver' in window){document.documentElement.classList.add('js-reveal');const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px 30px 0px'});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}
-const note=document.getElementById('preview-note');document.querySelectorAll('[data-unconfigured]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();note.hidden=false;}));document.getElementById('illustration-link').addEventListener('click',e=>{e.preventDefault();document.getElementById('illustration').scrollIntoView({behavior:reducedMotion?'auto':'smooth'});note.hidden=false;});note.querySelector('button').addEventListener('click',()=>note.hidden=true);
+const note=document.getElementById('preview-note');document.querySelectorAll('[data-unconfigured]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();note.hidden=false;}));document.getElementById('illustration-link')?.addEventListener('click',e=>{e.preventDefault();document.getElementById('illustration').scrollIntoView({behavior:reducedMotion?'auto':'smooth'});note.hidden=false;});note?.querySelector('button').addEventListener('click',()=>note.hidden=true);
 
 document.querySelectorAll('[data-dialog]').forEach(button => {
   button.addEventListener('click', () => {
