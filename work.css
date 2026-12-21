@@ -1,0 +1,65 @@
+.collection-intro{background:#ffebe6;position:relative;isolation:isolate;overflow:hidden}
+.collection-intro:before{content:"";position:absolute;inset:0;background:url(assets/valley.webp) right bottom / cover no-repeat;z-index:-1}
+.collection-intro .wrap{padding-block:clamp(48px,5vw,84px)}
+.collection-intro h1{font:400 clamp(54px,5.6vw,86px)/1.06 var(--serif);letter-spacing:-.04em;margin:18px 0}
+.collection-intro em{color:var(--purple)}
+.collection-intro p{font-size:clamp(16px,1.24vw,19px);line-height:1.65;margin:0;max-width:min(45ch,42vw)}
+.collection-intro .eyebrow{color:#a34633}
+.collection{padding-bottom:clamp(54px,7vw,106px)}
+.filterbar,.filters{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.filterbar{justify-content:space-between;margin:36px 0 30px}
+.filters :is(button,a){color:#604573;border-radius:40px;background:transparent;border:1px solid #d9c4d6;font:500 15px var(--display);cursor:pointer;padding:11px 23px}
+.filters :is(button,a):hover{background:#f6e7ed}
+.filters [aria-pressed=true],.filters [aria-pressed=true]:hover{background:#694e80;color:white;border-color:#694e80}
+#count{font-size:14px;color:var(--muted)}
+.collection [hidden]{display:none}
+.cover{position:relative;aspect-ratio:1.6;border-radius:18px;overflow:hidden;background:#f5e7ee}
+.cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.watch{position:absolute;bottom:14px;right:14px;border-radius:50%;background:#231b46cf;color:white;width:39px;height:39px;display:grid;place-items:center;font-size:15px;padding:0}
+.project-info h2{font:600 clamp(18px,1.5vw,22px)/1.24 var(--display);margin-bottom:5px}
+.collection .project-info p{font-size:14px}
+.collection .project-info{padding:16px 2px 0}
+.collection .round-arrow{color:#9a463d;width:36px;height:36px}
+.collection .project-card:hover .round-arrow{color:white;background:#704f85;border-color:#704f85}
+@media(prefers-reduced-motion:no-preference){.project-card:hover .cover img{transform:scale(1.035)}}
+.detail{width:min(90vw,870px);padding:0;max-height:88dvh;overscroll-behavior:contain}
+.detail img{display:block;width:100%;height:auto}
+.detail form{position:sticky;top:12px;height:0;display:flex;justify-content:flex-end;padding-right:14px}
+.detail button{width:44px;height:44px;border:0;border-radius:50%;background:white;color:var(--navy);font:28px/1 Arial;cursor:pointer;box-shadow:0 2px 15px #201e4633}
+.overview{padding:clamp(20px,4vw,44px)}
+.overview img{margin-top:28px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:960px){.collection-intro:before{background-size:auto 100%;mask-image:linear-gradient(90deg,transparent 28%,black 66%)}.filters :is(button,a){padding:11px 16px}}
+@media(max-width:700px){
+.collection-intro .wrap{padding-block:35px 43vw}
+.collection-intro:before{background-image:url(assets/valley-mobile.webp);background-size:100% auto;mask-image:linear-gradient(transparent calc(100% - 57vw),black calc(100% - 37vw))}
+.collection-intro p{max-width:39ch;font-size:16px}
+.collection-intro h1{margin:12px 0}
+.filters{gap:7px}
+.filters :is(button,a){padding:10px 14px;font-size:14px}
+.filterbar{margin:23px 0;gap:12px}
+#count{position:absolute;clip-path:inset(50%)}
+.collection .work-grid{grid-template-columns:1fr;gap:32px}
+}
+.watch{font-size:0}
+.gallery-link{text-align:center}.filters button:not([aria-pressed]){display:none}
+.collection{padding-bottom:clamp(26px,3vw,50px)}
+@media(max-width:700px){
+.collection-intro .wrap{padding-bottom:52vw}
+.collection-intro:before{mask-image:linear-gradient(transparent calc(100% - 52vw),black calc(100% - 38vw))}
+.filters{width:100%;display:grid;grid-template-columns:repeat(6,1fr)}
+.filters :is(button,a){padding:11px 2px;grid-column:span 2}
+.filters :is(button,a):nth-last-child(-n+2){grid-column:span 3}
+}
+
+.gallery-head{padding-block:clamp(35px,5vw,74px) 30px}
+.gallery-head h1{font:400 clamp(44px,6vw,82px)/1.1 var(--serif);letter-spacing:-.035em;margin:16px 0}
+.gallery-head p,.artwork p{color:var(--muted);line-height:1.55}
+.art-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 26px;padding-bottom:38px}
+.artwork{margin:0}
+.artwork:first-child{grid-column:1/-1}
+.artwork img{display:block;width:100%;height:auto;border-radius:16px}
+.artwork h2{font:600 21px var(--display);margin:16px 0 5px}
+.artwork p{margin:0}
+@media(max-width:760px){.art-grid{grid-template-columns:1fr}.filterbar #count{display:none}}
+@media(min-width:701px) and (max-width:815px){.filters :is(button,a){padding-inline:12px}}
